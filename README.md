@@ -1,2 +1,11 @@
 # hello-world
-Tarea 3.4 de Entornos de Desarrollo
+
+Repositorio de la Tarea 3.4 de Entornos de Desarrollo (1º DAW).
+
+Hecho por Alejandro, en 1º DAW del IES La Asunción
+
+## Repositorios con estrella
+
+- [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python): tiene muchos algoritmos hechos en Python y me sirve para practicar lo que damos en Programación.
+- [microsoft/vscode](https://github.com/microsoft/vscode): es el editor que usamos en clase para todas las asignaturas.
+- [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code): tiene trozos de código cortos y bien explicados para aprender JavaScript. Búsqueda: `language:javascript stars:>10000`.
